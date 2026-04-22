@@ -1,0 +1,122 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap');
+
+:root {
+  --med-bg: #f3f8fc;
+  --med-surface: #ffffff;
+  --med-primary: #0072ce;
+  --med-primary-strong: #0058a3;
+  --med-accent: #00b8d9;
+  --med-text: #0f2d4c;
+  --med-muted: #6a7f96;
+  --med-border: #d8e6f2;
+  --med-success: #1f9d62;
+}
+
+* {
+  @apply box-border;
+}
+
+body {
+  color: var(--med-text);
+  font-family: 'Outfit', 'Segoe UI', sans-serif;
+  background:
+    radial-gradient(circle at 90% -15%, rgba(0, 184, 217, 0.24), transparent 42%),
+    radial-gradient(circle at -20% 80%, rgba(0, 114, 206, 0.12), transparent 36%),
+    var(--med-bg);
+}
+
+html {
+  @apply scroll-smooth;
+}
+
+::-webkit-scrollbar {
+  @apply w-2 h-2;
+}
+
+::-webkit-scrollbar-track {
+  background: #eaf2f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b9cee0;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #95afc8;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.35s ease-out;
+}
+
+.spinner {
+  @apply inline-block animate-spin rounded-full h-4 w-4 border-2 border-transparent;
+  border-top-color: currentColor;
+}
+
+.med-shell {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.55));
+  backdrop-filter: blur(8px);
+}
+
+.med-title {
+  font-family: 'Manrope', 'Outfit', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.med-card {
+  background: var(--med-surface);
+  border: 1px solid var(--med-border);
+  border-radius: 1rem;
+  box-shadow: 0 18px 40px -34px rgba(11, 47, 83, 0.45);
+}
+
+.med-button-primary {
+  background: linear-gradient(135deg, var(--med-primary), var(--med-primary-strong));
+  color: #fff;
+  border-radius: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.med-button-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px -16px rgba(0, 91, 171, 0.8);
+  filter: brightness(1.03);
+}
+
+.med-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.med-chip-success {
+  color: var(--med-success);
+  background: rgba(31, 157, 98, 0.12);
+}
+
+.med-chip-info {
+  color: var(--med-primary);
+  background: rgba(0, 114, 206, 0.12);
+}

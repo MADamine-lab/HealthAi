@@ -1,0 +1,32 @@
+
+  GET|HEAD        / ......................................... routes/web.php:5
+  POST            api/v1/auth/login ..................... AuthController@login
+  POST            api/v1/auth/logout ................... AuthController@logout
+  GET|HEAD        api/v1/auth/me ........................... AuthController@me
+  POST            api/v1/auth/register ............... AuthController@register
+  GET|HEAD        api/v1/conversations .......... ConversationController@index
+  POST            api/v1/conversations .......... ConversationController@store
+  GET|HEAD        api/v1/conversations/{conversation} ConversationController@ÔÇª
+  PUT             api/v1/conversations/{conversation} ConversationController@ÔÇª
+  DELETE          api/v1/conversations/{conversation} ConversationController@ÔÇª
+  POST            api/v1/conversations/{conversation}/archive ConversationConÔÇª
+  GET|HEAD        api/v1/conversations/{conversation}/messages MessageControlÔÇª
+  POST            api/v1/conversations/{conversation}/messages MessageControlÔÇª
+  GET|HEAD        api/v1/conversations/{conversation}/messages/{message} MessÔÇª
+  DELETE          api/v1/conversations/{conversation}/messages/{message} MessÔÇª
+  GET|HEAD        api/v1/documents documents.index ÔÇ║ DocumentController@index
+  POST            api/v1/documents documents.store ÔÇ║ DocumentController@store
+  GET|HEAD        api/v1/documents/{document} documents.show ÔÇ║ DocumentControÔÇª
+  PUT|PATCH       api/v1/documents/{document} documents.update ÔÇ║ DocumentContÔÇª
+  DELETE          api/v1/documents/{document} documents.destroy ÔÇ║ DocumentConÔÇª
+  POST            api/v1/users/change-password . UserController@changePassword
+  GET|HEAD        api/v1/users/profile ................ UserController@profile
+  PUT             api/v1/users/profile .......... UserController@updateProfile
+  GET|HEAD        sanctum/csrf-cookie sanctum.csrf-cookie ÔÇ║ Laravel\Sanctum  ÔÇª
+  GET|HEAD        storage/{path} storage.local ÔÇ║ vendor/laravel/framework/srcÔÇª
+  PUT             storage/{path} storage.local.upload ÔÇ║ vendor/laravel/framewÔÇª
+  GET|HEAD        up vendor/laravel/framework/src/Illuminate/Foundation/ConfiÔÇª
+  GET|HEAD        {fallbackPlaceholder} .................... routes/web.php:10
+
+                                                           Showing [28] routes
+
